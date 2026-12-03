@@ -2999,3 +2999,29 @@ h3 {
 .explore-card:hover .explore-arrow {
   transform: translate(2px, -2px);
 }
+/* VENUE MAP */
+
+.venue-map {
+  width: 100%;
+  margin-top: 30px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+
+.venue-map iframe {
+  display: block;
+  width: 100%;
+  height: 350px;
+}
+
+.map-caption {
+  margin-top: 12px;
+  color: #6d6065;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 760px) {
+  .venue-map iframe {
+    height: 280px;
+  }
+}
